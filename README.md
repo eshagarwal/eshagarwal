@@ -1,6 +1,8 @@
 [![Hey, I'm Esha Agarwal, AI & Full Stack Engineer](banner.jpg)](https://eshagarwal.pages.dev)
 
-I am a full stack developer and AI engineer in Germany, with more than three years of work experience in integrations, APIs, web apps and automated testing. I am looking for a full-time job in Germany.
+I am a Full Stack Developer and AI Engineer with over three years of professional experience working on integrations, APIs, web applications and automated testing.
+
+I am currently looking for a full-time opportunity in Germany.
 
 **[Portfolio](https://eshagarwal.pages.dev)** · **[LinkedIn](https://www.linkedin.com/in/esha-agarwal-512a26218/)** · **[Email](mailto:esha.agarwal0212@gmail.com)**
 
