@@ -6,7 +6,7 @@ I am a full stack developer and AI engineer in Germany, with more than three yea
 
 ## 👩‍💻 About me
 
-- 🚗 **BMW Group:** built AI agents during my internship and master's thesis
+- 🚗 **BMW Group:** built AI agents during my internship
 - 🩺 **CrewLinQ:** product features for web and mobile, and automated tests
 - 🏦 **Ozone API:** open banking integrations and dashboards
 - 🎓 **M.Eng. Computer Science** at Gisma, Berlin. Thesis submitted in December 2026
