@@ -1,4 +1,4 @@
-[![Hey, I am Esha Agarwal, AI & Full Stack Engineer](banner.jpg)](https://eshagarwal.pages.dev)
+[![Hey, I am Esha Agarwal, AI & Full Stack Engineer](hello.jpg)](https://eshagarwal.pages.dev)
 
 I am a Full Stack Developer and AI Engineer with over three years of professional experience working on integrations, APIs, web applications and automated testing.
 
